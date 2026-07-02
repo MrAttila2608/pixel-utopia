@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixel Utopia – Minecraft Server</title>
+  <meta name="description" content="Pixel Utopia – Dein Minecraft-Abenteuer mit Vote-Belohnungen, Community, Events und mehr." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand"><img src="assets/pixel-utopia-logo.png" alt="Pixel Utopia Logo" /><span>Pixel Utopia</span></div>
+      <div class="nav-links"><a href="#vote">Voten</a><a href="#join">Server-IP</a><a href="#discord">Discord</a></div>
+    </nav>
+    <section class="hero-content">
+      <img class="logo-main" src="assets/pixel-utopia-logo.png" alt="Pixel Utopia" />
+      <div class="hero-text">
+        <p class="eyebrow">Minecraft Netzwerk</p>
+        <h1>Dein Abenteuer.<br />Deine Welt.</h1>
+        <p class="subtitle">Baue, erkunde, vote und sammle Belohnungen auf Pixel Utopia.</p>
+        <div class="hero-buttons"><a class="btn primary" href="#join">Jetzt spielen</a><a class="btn secondary" href="#vote">Vote-Belohnungen</a></div>
+      </div>
+    </section>
+  </header>
+  <main>
+    <section id="join" class="card server-card">
+      <h2>🎮 Server-IP</h2>
+      <p>Verbinde dich mit unserem Minecraft-Server:</p>
+      <div class="ip-box"><span id="serverIp">194.164.96.21:25583</span><button onclick="copyIP()">Kopieren</button></div>
+      <p class="hint" id="copyHint"></p>
+    </section>
+    <section id="vote" class="card">
+      <h2>🗳 Vote für uns</h2>
+      <p>Vote täglich und erhalte Belohnungen auf dem Server.</p>
+      <img class="vote-banner" src="assets/vote-banner.png" alt="Vote für Pixel Utopia" />
+      <div class="vote-grid">
+        <a class="vote-link" href="https://minecraft-server.eu/vote/index/239C3" target="_blank" rel="noreferrer">Minecraft-Server.eu</a>
+        <a class="vote-link disabled" href="#" aria-disabled="true">Minecraft-MP bald</a>
+        <a class="vote-link disabled" href="#" aria-disabled="true">TopG bald</a>
+        <a class="vote-link disabled" href="#" aria-disabled="true">PlanetMinecraft bald</a>
+      </div>
+    </section>
+    <section class="features">
+      <article class="feature"><h3>💎 Vote-Kiste</h3><p>Nutze Voting Points, um dir Belohnungen aus der Vote-Kiste zu sichern.</p></article>
+      <article class="feature"><h3>🌍 Survival</h3><p>Erkunde eine liebevoll aufgebaute Welt und erschaffe dein eigenes Zuhause.</p></article>
+      <article class="feature"><h3>🎉 Community</h3><p>Events, Belohnungen und gemeinsame Abenteuer erwarten dich.</p></article>
+    </section>
+    <section id="discord" class="card"><h2>💬 Discord</h2><p>Füge hier später deinen Discord-Link ein.</p><a class="btn secondary" href="#" target="_blank" rel="noreferrer">Discord folgt</a></section>
+  </main>
+  <footer><p>© 2026 Pixel Utopia. Nicht mit Mojang oder Microsoft verbunden.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
